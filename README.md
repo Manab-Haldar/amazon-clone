@@ -3,8 +3,8 @@
 A simple front-end clone of the Amazon homepage built using **HTML** and **CSS**.  
 This project focuses on layout, spacing, navigation bars, hero sections, product cards, and footer design.
 
-## Live Preview
-You can open `index.html` in your browser to view the project locally.
+## Live Demo
+🔗 [View Live Project](https://manab-haldar.github.io/amazon-clone/)
 
 ## Features
 - Top navigation bar with logo, search bar, sign-in, orders, and cart
